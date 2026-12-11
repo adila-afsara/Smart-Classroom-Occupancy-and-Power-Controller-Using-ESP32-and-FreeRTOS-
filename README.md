@@ -1,1 +1,1 @@
-# Smart-Classroom-Occupancy-and-Power-Controller-Using-ESP32-and-FreeRTOS-
+# Smart Classroom Occupancy and Power Controller Using ESP32 and FreeRTOS
